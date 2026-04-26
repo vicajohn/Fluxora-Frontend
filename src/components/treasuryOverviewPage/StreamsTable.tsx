@@ -4,23 +4,78 @@ import { Stream } from "./Stream";
 
 export default function StreamsTable() {
   return (
-    <div className="overflow-x-auto rounded-lg" style={{ border: "1px solid var(--color-border-default)" }}>
+    <div 
+      className="overflow-x-auto"
+      style={{ 
+        border: `1px solid var(--border-neutral)`,
+        borderRadius: "var(--radius-lg)",
+        backgroundColor: "var(--surface-base)"
+      }}
+    >
       <table className="w-full text-left border-collapse">
         <thead>
           <tr 
             style={{ 
-              backgroundColor: "var(--color-surface-raised)",
-              color: "var(--color-text-muted)",
-              fontSize: "12px",
-              fontWeight: "600",
-              letterSpacing: "0.05em",
+              backgroundColor: "var(--surface-sunken)",
+              color: "var(--text-muted)",
+              borderBottom: `1px solid var(--border-neutral)`
             }}
           >
-            <th className="py-4 px-3">STREAM</th>
-            <th className="py-4 px-3">RECIPIENT</th>
-            <th className="py-4 px-3">RATE</th>
-            <th className="py-4 px-3">STATUS</th>
-            <th className="py-4 px-3">ACTION</th>
+            <th 
+              className="text-left align-middle"
+              style={{ 
+                padding: "var(--space-md) var(--space-md)",
+                font: "var(--font-label-sm)",
+                letterSpacing: "var(--letter-spacing-wide)",
+                textTransform: "uppercase"
+              }}
+            >
+              STREAM
+            </th>
+            <th 
+              className="text-left align-middle"
+              style={{ 
+                padding: "var(--space-md) var(--space-md)",
+                font: "var(--font-label-sm)",
+                letterSpacing: "var(--letter-spacing-wide)",
+                textTransform: "uppercase"
+              }}
+            >
+              RECIPIENT
+            </th>
+            <th 
+              className="text-left align-middle"
+              style={{ 
+                padding: "var(--space-md) var(--space-md)",
+                font: "var(--font-label-sm)",
+                letterSpacing: "var(--letter-spacing-wide)",
+                textTransform: "uppercase"
+              }}
+            >
+              RATE
+            </th>
+            <th 
+              className="text-left align-middle"
+              style={{ 
+                padding: "var(--space-md) var(--space-md)",
+                font: "var(--font-label-sm)",
+                letterSpacing: "var(--letter-spacing-wide)",
+                textTransform: "uppercase"
+              }}
+            >
+              STATUS
+            </th>
+            <th 
+              className="text-left align-middle"
+              style={{ 
+                padding: "var(--space-md) var(--space-md)",
+                font: "var(--font-label-sm)",
+                letterSpacing: "var(--letter-spacing-wide)",
+                textTransform: "uppercase"
+              }}
+            >
+              ACTION
+            </th>
           </tr>
         </thead>
 
